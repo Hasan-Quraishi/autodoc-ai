@@ -1,0 +1,4 @@
+# Python dependencies for autodoc-ai
+python-dotenv
+openai
+requests
